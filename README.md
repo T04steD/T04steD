@@ -4,8 +4,6 @@ Hi!!!!
 
 I'm an IT student at INSA Toulouse, France.
 
-
-<pre style="line-height: 0.5;"><code>
 ```
                            ##==#                  
                         **-+=+=#                  
@@ -35,4 +33,3 @@ I'm an IT student at INSA Toulouse, France.
             %%=#+@%               @*****%         
                                    @%@%%          
 ```
-</code></pre>
